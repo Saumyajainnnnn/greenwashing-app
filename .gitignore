@@ -1,0 +1,84 @@
+# --- COMPREHENSIVE GIT IGNORE FILE FOR PYTHON & REACT NATIVE ---
+
+# -----------------
+
+# 1. PYTHON / VENV
+
+# -----------------
+
+# Virtual Environments
+
+.venv/
+env/
+venv/
+pypackages/
+
+# Byte-compiled files
+
+pycache/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+
+# Distribution/Packaging
+
+build/
+develop-eggs/
+dist/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+.installed.cfg
+MANIFEST
+
+# Testing & Cache
+
+.tox/
+.nox/
+.coverage
+.coverage.*
+.pytest_cache/
+
+ML/HuggingFace Caches
+
+.cache/
+hf_cache/
+
+# -----------------
+
+# 2. JAVASCRIPT / NODE / REACT NATIVE (FRONTEND)
+
+# -----------------
+
+Node Modules
+
+node_modules/
+
+Expo / React Native Build Outputs
+
+.expo/
+web-build/
+android/build/
+ios/build/
+
+# -----------------
+
+# 3. IDE / SYSTEM / MISC
+
+# -----------------
+
+IDE Folders (VSCode, PyCharm)
+
+.vscode/
+.idea/
+
+OS Files
+
+.DS_Store
+Thumbs.db
+
+# Environment Variables
+
+.env
